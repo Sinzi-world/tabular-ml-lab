@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabular-ml-lab"
+version = "0.1.0"
+description = "Exact CART, blockwise kNN and Newton boosting for binary classification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[tool.setuptools.packages.find]
+include = ["tabular_ml*"]
